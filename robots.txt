@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/images/logo-sm.webp
+
+Sitemap: https://eaglecrownmedia.com/sitemap.xml
