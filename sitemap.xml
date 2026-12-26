@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://eaglecrownmedia.com/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/og-cover.jpg</image:loc>
+      <image:title>Eagle Crown Media — Web Design, Graphic Design, Video Editing &amp; Digital Marketing</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/about.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/about-team.webp</image:loc>
+      <image:title>About Eagle Crown Media Studio</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/services.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/service-web.webp</image:loc>
+      <image:title>Web Design Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/service-branding.webp</image:loc>
+      <image:title>Graphic Design Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/service-film.webp</image:loc>
+      <image:title>Video Editing and Color Grading Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/service-web.webp</image:loc>
+      <image:title>Digital Marketing Services</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/projects.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/project-arch.webp</image:loc>
+      <image:title>Apex Stays Responsive Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/project-watch.webp</image:loc>
+      <image:title>Chronos Promo Cut and Grade</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://eaglecrownmedia.com/assets/images/project-stage.webp</image:loc>
+      <image:title>Nocturne Live Event Aftermovie</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/blogs.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/contact.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/privacy-policy.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://eaglecrownmedia.com/terms-of-service.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.30</priority>
+  </url>
+</urlset>

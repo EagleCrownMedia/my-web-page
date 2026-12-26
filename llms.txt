@@ -1,0 +1,22 @@
+# Eagle Crown Media
+
+> Creative digital studio based in Chennai, India, working remotely worldwide.
+
+## Core Services (Strictly 4 Disciplines)
+1. **Web Design** — Responsive, mobile-first, SEO-ready websites, business sites, landing pages, redesigns, Core Web Vitals optimization, and structured JSON-LD schema.
+2. **Graphic Design** — Logos, mini brand kits, event/promo posters, flyers, Instagram & LinkedIn carousels, ad banners, YouTube thumbnails, brochures, and pitch decks.
+3. **Video Editing & Color Grading (Post-Production Only)** — Cinematic cuts, DaVinci Resolve Log-to-Rec.709 color grading (S-Log, C-Log, D-Log, Apple Log), Reels/Shorts, YouTube long-form edits, event/wedding recaps, sound sync, SFX, lower thirds, and captions. *Note: Eagle Crown Media does NOT provide film direction, on-set shooting, camera crews, or 3D CGI.*
+4. **Digital Marketing** — On-page & local SEO, Google Business Profile optimization, social media content management, Meta/Google Ads campaigns, lead funnels, and monthly reporting.
+
+## Key Pages
+- Home: https://eaglecrownmedia.com/
+- About: https://eaglecrownmedia.com/about.html
+- Services & Packages: https://eaglecrownmedia.com/services.html
+- Portfolio Case Studies: https://eaglecrownmedia.com/projects.html
+- Guides & Blogs: https://eaglecrownmedia.com/blogs.html
+- Contact: https://eaglecrownmedia.com/contact.html
+
+## Contact
+- Location: Chennai, Tamil Nadu, India (Remote Worldwide)
+- Email: hello@eaglecrownmedia.com
+- Phone / WhatsApp: +91-98400-00000 (Placeholder)
