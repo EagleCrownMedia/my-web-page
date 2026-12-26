@@ -151,7 +151,7 @@
       year: '2025',
       duration: 'Ongoing Monthly',
       location: 'Chennai, India',
-      image: 'assets/images/blog-spatial.webp',
+      image: 'assets/images/service-web.webp',
       summary: 'Local search visibility upgrade paired with custom Meta lead-generation ads designed to keep WhatsApp and form inquiries consistent.',
       challenge: 'Brand relied solely on referrals while competitors appeared higher on Google Maps and ran structured Instagram offer ads.',
       approach: 'Optimized Google Business Profile categories and updates, aligned landing page keywords, paired fresh static and Reel ad creatives, and monitored cost per inquiry weekly.',
@@ -188,7 +188,7 @@
       year: '2025',
       duration: '4 Days',
       location: 'Remote (Dropbox)',
-      image: 'assets/images/blog-print.webp',
+      image: 'assets/images/service-branding.webp',
       summary: 'High-contrast launch posters, digital flyers, and 12 click-focused YouTube thumbnail templates crafted for quick mobile readability.',
       challenge: 'Crowded text-heavy thumbnails and inconsistent event flyers failed to stand out on YouTube and WhatsApp feeds.',
       approach: 'Stripped clutter down to one focal subject, bold 3–4 word hooks, clean hierarchy, and high-contrast gold/charcoal framing tested at small mobile widths.',
@@ -304,7 +304,7 @@
       date: 'November 20, 2026',
       readTime: '6 min read',
       author: 'Eagle Crown Media',
-      image: 'assets/images/studio-screening.webp',
+      image: 'assets/images/about-team.webp',
       paragraphs: [
         'Dropping a creative LUT straight onto unadjusted Log footage almost always crushes shadows, shifts skin tones, and exaggerates mismatches between cameras.',
         'In DaVinci Resolve, reliable cinematic grading follows a clean order: proper Log-to-Rec.709 Color Space Transform first, exposure and contrast balancing second, white-balance matching third, skin-tone protection fourth, and creative mood styling last.',
@@ -322,7 +322,7 @@
       date: 'November 06, 2026',
       readTime: '5 min read',
       author: 'Eagle Crown Media',
-      image: 'assets/images/project-macro.webp',
+      image: 'assets/images/project-watch.webp',
       paragraphs: [
         'Mobile viewers decide whether to scroll past within the first two seconds. Starting with a slow fade-in or logo animation loses half your audience immediately.',
         'Open on your sharpest movement or clearest spoken hook, keep clean captions centered inside safe zones away from platform buttons, and pace cuts deliberately around sound hits and natural breath.'
@@ -339,7 +339,7 @@
       date: 'October 22, 2026',
       readTime: '6 min read',
       author: 'Eagle Crown Media',
-      image: 'assets/images/blog-spatial.webp',
+      image: 'assets/images/service-web.webp',
       paragraphs: [
         'When local customers search for services near them, Google evaluates your Business Profile completeness, genuine customer reviews, website clarity, and city/service relevance together.',
         'Updating photos regularly, matching NAP (Name, Address, Phone) details identically across listings, and publishing dedicated service pages covering common questions steadily builds organic inquiries.'
@@ -356,7 +356,7 @@
       date: 'October 08, 2026',
       readTime: '5 min read',
       author: 'Eagle Crown Media',
-      image: 'assets/images/blog-optics.webp',
+      image: 'assets/images/service-film.webp',
       paragraphs: [
         'Modern ad platforms optimize delivery around who actually pauses, watches, and clicks your creative — not just narrow manual interest toggles.',
         'Testing two or three distinct graphic posters and punchy 15-second edited video hooks side by side reveals quickly what resonates with buyers and lowers cost per lead.'
